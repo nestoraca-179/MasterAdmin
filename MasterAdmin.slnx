@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MasterAdmin.Application/MasterAdmin.Application.csproj" />
+  <Project Path="MasterAdmin.Domain/MasterAdmin.Domain.csproj" />
+  <Project Path="MasterAdmin.Infrastructure/MasterAdmin.Infrastructure.csproj" />
+  <Project Path="MasterAdmin/MasterAdmin.csproj" />
+</Solution>
